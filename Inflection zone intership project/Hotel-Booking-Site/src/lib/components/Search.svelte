@@ -1,4 +1,5 @@
 <script>
+    const apiUrl = import.meta.env.VITE_API_BASE_URL;
     import { onMount } from 'svelte';
     import flatpickr from 'flatpickr';
     import 'flatpickr/dist/flatpickr.css';
@@ -17,7 +18,7 @@
   
     const searchHotels = async () => {
       try {
-        const response = await fetch(`http://localhost:7272/api/v1/hotel/search?Name=${location}`);
+        const response = await fetch(`${apiUrl}/hotel/search?Name=${location}`);
         const data = await response.json();
         if (data.Status === "success" && Array.isArray(data.Data?.HotelRecords?.Items)) {
           hotels.set(data.Data.HotelRecords.Items);

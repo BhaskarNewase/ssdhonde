@@ -1,4 +1,5 @@
 <script lang="ts">
+    const apiUrl = import.meta.env.VITE_API_BASE_URL;
     let roomName = '';
     let roomDescription = '';
     let roomNumber = '';
@@ -24,7 +25,7 @@
       successMessage = '';
   
       try {
-        const response = await fetch('http://localhost:7272/api/v1/roomtypes/', {
+        const response = await fetch(`${apiUrl}/roomtypes/`, {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -58,7 +59,7 @@
       successMessage = '';
   
       try {
-        const response = await fetch('http://localhost:7272/api/v1/room/', {
+        const response = await fetch(`${apiUrl}/room/`, {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -94,7 +95,7 @@
       successMessage = '';
   
       try {
-        const response = await fetch('http://localhost:7272/api/v1/roomamenities/', {
+        const response = await fetch(`${apiUrl}/roomamenities/`, {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
