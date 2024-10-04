@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Portfoilio Wbsite HTML CSS and Javascript</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- box icons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="cover cover-left"></div>
+      <div class="cover cover-right"></div>
+
+      <div class="book">
+        <!-- profile page -->
+        <div class="book-page page-left">
+          <div class="profile-page">
+            <img src="Photo .png" alt="" height="30%" width="30%" />
+            <h1>Anjali Hole</h1>
+            <h3>Node js Developer</h3>
+
+            <div class="social-media">
+              <a href=""><i class="bx bxl-linkedin-square"></i></a>
+            </div>
+
+            <p>Hi, I'am Anjali Hole, a node js developer.</p>
+            <div class="btn-box">
+              <a href="#" class="btn">Download CV</a>
+              <a href="#" class="btn contact-me"> Contact Me</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- page 1 & page 2 -->
+        <div class="book-page page-right turn" id="turn-1">
+          <!-- page 1 (work experience) -->
+          <div class="page-front">
+            <h2 class="title">Work Experience</h2>
+
+            <div class="workeduc-box">
+              <div class="workeduc-content">
+                <span class="year"><i class="bx bxs-calendar"></i>2022</span>
+                <h4>
+                  Brain Vision Technology Pvt Ltd – Pune India | Sep/2022 –
+                  Current
+                </h4>
+              </div>
+            </div>
+            <span class="number-page">1</span>
+            <!-- next-button -->
+            <span class="nextprev-btn" data-page="turn-1">
+              <i class="bx bx-chevron-right"></i>
+            </span>
+          </div>
+          <!-- page 2 (education) -->
+          <div class="page-back">
+            <h3 class="title">Education</h3>
+
+            <div class="workeduc-box">
+              <div class="workeduc-content">
+                <span class="year"
+                  ><i class="bx bxs-calendar"></i>2016-2019</span
+                >
+                <h4>BE-Pune University</h4>
+                <p>E&TC DKGOF</p>
+              </div>
+              <div class="workeduc-content">
+                <span class="year"
+                  ><i class="bx bxs-calendar"></i>2013-2016</span
+                >
+                <h4>Diploma-Pune University</h4>
+                <p>E&TC DKGOF</p>
+              </div>
+            </div>
+
+            <span class="number-page">2</span>
+            <!-- prev-button -->
+            <span class="nextprev-btn back" data-page="turn-1">
+              <i class="bx bx-chevron-left"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- page 3 & page 4 -->
+        <div class="book-page page-right turn" id="turn-2">
+          <!-- page 3 (my service) -->
+          <div class="page-front">
+            <h3 class="title">My Services</h3>
+            <div class="service-box">
+              <div class="services-content">
+                <i class="bx bx-code-alt"></i>
+                <h4>Node Js Development</h4>
+                <p>kakajjk</p>
+                <a href="#" class="btn">Read More</a>
+              </div>
+              <div class="services-content">
+                <i class="bx bx-code-alt"></i>
+                <h4>Node Js Development</h4>
+                <p>kakajjk</p>
+                <a href="#" class="btn">Read More</a>
+              </div>
+            </div>
+            <span class="number-page">3</span>
+            <!-- next-button -->
+            <span class="nextprev-btn" data-page="turn-2">
+              <i class="bx bx-chevron-right"></i>
+            </span>
+          </div>
+          <!-- page 4 (my skills) -->
+          <div class="page-back">
+            <h3 class="title">My Skills</h3>
+            <div class="skills-box">
+              <div class="skills-content">
+                <h4>Front-End</h4>
+                <div class="content">
+                  <span> <i class="bx bxl-html5"></i>HTML,</span>
+                  <span><i class="bx bxl-css3"></i>CSS,</span>
+                  <span><i class="bx bxl-javascript"></i>Javascript,</span>
+                  <span><i class="bx bxl-tailwind-css"></i>Tailwind,</span>
+                  <span>Sveltkit</span>
+                </div>
+              </div>
+
+              <div class="skills-content">
+                <h4>Back-End</h4>
+                <div class="content">
+                  <span><i class="bx bxl-javascript"></i>Javascript,</span>
+                  <span><i class="bx bxl-nodejs"></i>Node Js</span>
+                </div>
+              </div>
+
+              <div class="skills-content">
+                <h4>Database</h4>
+                <div class="content">
+                  <span> <i class="bx bxl-postgresql"></i>Postgress,</span>
+                  <span>MySQL</span>
+                </div>
+              </div>
+
+              <div class="skills-content">
+                <h4>ORM</h4>
+                <div class="content">
+                  <span>Sequalize ORM</span>
+                </div>
+              </div>
+
+              <div class="skills-content">
+                <h4>Basic Of Python</h4>
+                <div class="content">
+                  <!-- <span>Sequalize ORM</span> -->
+                </div>
+              </div>
+            </div>
+
+            <span class="number-page">4</span>
+            <!-- prev-button -->
+            <span class="nextprev-btn back" data-page="turn-2">
+              <i class="bx bx-chevron-left"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- page 5 & page 6-->
+        <div class="book-page page-right turn" id="turn-3">
+          <!-- page 5 (latest project or my prortfolio) -->
+          <div class="page-front">
+            <h3 class="titile">My Project</h3>
+            <div class="portfolio-box">
+              <img src="" alt="" />
+              <div class="info-box">
+                <div class="info-title">
+                  <h4>Project Name</h4>
+                  <a href="#"
+                    >Live Preview<i class="bx bx-link-external"></i
+                  ></a>
+                </div>
+                <p>Tech Used:</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Obcaecati, quisquam!
+                </p>
+              </div>
+              <div class="btn-box">
+                <a href="#" class="btn">Source Code</a>
+                <a href="#" class="btn">More Projects</a>
+              </div>
+            </div>
+            <span class="number-page">5</span>
+            <!-- next-button -->
+            <span class="nextprev-btn" data-page="turn-3">
+              <i class="bx bx-chevron-right"></i>
+            </span>
+          </div>
+          <!-- page 6 (Contact Me) -->
+          <div class="page-back">
+            <h3 class="titile">Contact Me!</h3>
+            <div class="contact-box">
+                <form action="#">
+                    <input type="text" class="field" placeholder="Full Name" required>
+                    <input type="email" class="field" placeholder="Email" required>
+                    <input type="submit" class="btn" value="send message">
+                </form>
+            </div>
+
+            <span class="number-page">6</span>
+            <!-- prev-button -->
+            <span class="nextprev-btn back" data-page="turn-3">
+              <i class="bx bx-chevron-left"></i>
+            </span>
+
+            <a href="#" class="back-profile">
+                <p>Profile</p>
+                <i class='bx bxs-user'></i>
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
